@@ -1,0 +1,9 @@
+stage,chains_observed,median_days,mean_days,p90_days
+1. Create PR -> Approve PR,607,2.43,3.37,7.3
+2. Approve PR -> Create RFQ,607,2.89,3.84,7.81
+3. Create RFQ -> Create PO,927,0.9,1.3,2.82
+4. Create PO -> Approve PO,927,2.4,3.02,6.25
+5. Approve PO -> Create GR,927,3.43,4.23,8.44
+6. Create GR -> Create Invoice,927,2.36,2.79,5.66
+7. Create Invoice -> Two-Way Match,927,0.08,0.39,0.92
+8. Two-Way Match -> Execute Payment,927,3.25,4.03,8.28

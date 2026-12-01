@@ -1,0 +1,5 @@
+method,row_count,total_amount
+1. True Total Payment Spend,927,58785600.0
+2. Naive Unfiltered Payment Table (2x History Trap),1854,117571200.0
+3. Naive Join to Purchase Orders (1.6x Fan Trap),1598,93598500.0
+4. Naive Join to PO + GR (4.0x Fan Trap!),4042,234738400.0

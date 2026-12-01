@@ -1,0 +1,12 @@
+pillar,dataset,kpi,value,count_or_exposure
+1. Financial & Compliance Risk,SAP P2P,Maverick Intake Rate (Skipped PR),21.4%,198 / 927 chains
+1. Financial & Compliance Risk,SAP P2P,Duplicate Payment Exposure,20.3%,"239 excess events ($12,465,750)"
+1. Financial & Compliance Risk,BPIC 2019,Maverick Buying (Invoice Before PO),1.44%,"3,621 items ($169,165,299 spend)"
+1. Financial & Compliance Risk,BPIC 2019,Payment Block Rate,22.18%,"55,839 items ($397,312,939 spend)"
+2. Cycle Time & Bottlenecks,SAP P2P,End-to-End Median Cycle Time,21.75 days,P90 = 32.78 days
+2. Cycle Time & Bottlenecks,SAP P2P,SLA Breach Share (> 21 days),54.5%,505 / 927 chains
+2. Cycle Time & Bottlenecks,BPIC 2019,Item Median Cycle Time,64.05 days,SLA > 60d breach = 53.20%
+3. Automation & Rework,SAP P2P,Touchless / Compliant Rate,50.8%,471 / 927 chains
+3. Automation & Rework,SAP P2P,PR Delegation Rework Rate,13.2%,122 chains (100% in Pur. Group 001)
+3. Automation & Rework,BPIC 2019,Touchless Item Rate,68.31%,"171,947 / 251,734 items"
+3. Automation & Rework,BPIC 2019,Rework Rate (Qty / Price / Cancel),12.59%,"31,700 items"

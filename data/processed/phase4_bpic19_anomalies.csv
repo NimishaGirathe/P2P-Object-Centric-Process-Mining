@@ -1,0 +1,6 @@
+anomaly,po_items,pct_of_items,spend_value,pct_of_spend
+Payment Block Removed (Cash Delay),55839,22.18,397312939.0,25.47
+Quantity Changed (Rework),17590,6.99,109878518.0,7.04
+Price Changed (Rework),11224,4.46,223935956.0,14.35
+Invoice Receipt Cancelled (Rework),6471,2.57,232285286.0,14.89
+Maverick Buying (Invoice Before PO),3621,1.44,169165299.0,10.84

@@ -1,0 +1,11 @@
+.venv/
+data/raw/
+data/processed/*.sqlite*
+p2p/
+zenodo/
+__pycache__/
+*.pyc
+*.code-workspace
+.DS_Store
+.ipynb_checkpoints/
+docs/interview_5min_walkthrough.md

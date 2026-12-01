@@ -1,0 +1,5 @@
+cItemCat,po_items,total_spend,median_cycle_days,maverick_pct,pay_block_pct,price_chg_pct
+2-way match,1044,13213158.0,23.7,57.95,0.1,0.96
+"3-way match, invoice after GR",15182,754043323.0,63.38,2.29,14.69,7.2
+"3-way match, invoice before GR",221010,792935015.0,66.35,1.21,24.26,4.56
+Consignment,14498,0.0,19.93,0.0,0.0,0.28

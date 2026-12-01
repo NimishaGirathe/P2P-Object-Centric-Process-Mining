@@ -1,0 +1,11 @@
+initiative,dataset,scenario,baseline_exceptions,exceptions_eliminated,hours_saved,labor_savings_usd
+1. Auto-Tolerance & Pre-GR Reminders (BPIC19 Payment Blocks),BPIC 2019,Conservative (30%),55839,16752,2791.9,125638.0
+1. Auto-Tolerance & Pre-GR Reminders (BPIC19 Payment Blocks),BPIC 2019,Target (60%),55839,33503,5583.9,251275.0
+2. Catalog Price/Qty Validation (BPIC19 Rework Loops),BPIC 2019,Conservative (30%),31700,9510,2377.5,106988.0
+2. Catalog Price/Qty Validation (BPIC19 Rework Loops),BPIC 2019,Target (60%),31700,19020,4755.0,213975.0
+3. Hard PO-First Control (BPIC19 Maverick Invoices),BPIC 2019,Conservative (30%),3621,1086,452.6,20368.0
+3. Hard PO-First Control (BPIC19 Maverick Invoices),BPIC 2019,Target (60%),3621,2173,905.2,40736.0
+4. Pre-Payment Duplicate Check (SAP P2P Group 002 Focus),SAP P2P,Conservative (30%),239,72,53.8,2420.0
+4. Pre-Payment Duplicate Check (SAP P2P Group 002 Focus),SAP P2P,Target (60%),239,143,107.5,4840.0
+5. Fix Delegation Matrix (SAP P2P Group 001),SAP P2P,Conservative (30%),122,37,12.2,549.0
+5. Fix Delegation Matrix (SAP P2P Group 001),SAP P2P,Target (60%),122,73,24.4,1098.0

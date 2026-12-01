@@ -1,0 +1,13 @@
+ocel_qualifier,total_links,distinct_sources,distinct_targets,avg_targets_per_source,avg_sources_per_target
+goods_receipt_pm,1941,1941,927,1.0,2.09
+Good Receipts of Purchase Order,1941,1941,927,1.0,2.09
+assigned_materials of PR,1807,729,1807,2.48,1.0
+Materials of Quotation,1807,729,1807,2.48,1.0
+Materials of Purchase Order,1807,1254,1807,1.44,1.0
+order_pm,1598,1598,927,1.0,1.72
+Purchase Order of Quotation,1598,927,1598,1.72,1.0
+invoice_receipt_pm,927,927,927,1.0,1.0
+Quotation of PR,927,927,927,1.0,1.0
+Invoice Receipts of Purchase Order,927,927,927,1.0,1.0
+Invoice Receipt of Goods Receipt,927,927,927,1.0,1.0
+Materials of Goods Receipt,550,415,550,1.33,1.0

@@ -1,0 +1,3 @@
+view,cases,avg_events_per_case,avg_gr_per_case,pct_cases_with_multi_gr,median_cycle_days,mean_cycle_days
+Flattened by PO (cPOID),76349,20.9,4.11,42.0,71.16,73.37
+Item-Level Reality (cID / POItem),251734,6.34,1.25,5.0,64.05,69.61
