@@ -95,13 +95,5 @@ Baseline touchless compliance stands at **50.8%** (SAP P2P) and **68.3%** (BPIC 
 └── src/          # Reproducible Python pipeline (Phases 1–6)
 ```
 
-**Run Locally:**
-```bash
-python3.12 -m venv .venv && source .venv/bin/activate
-pip install duckdb pandas numpy matplotlib seaborn scipy networkx lxml tqdm ijson
-pip install --no-deps pm4py
-# Place raw logs in data/raw/ and run src/phase1_bpic19_stream.py -> src/phase6_export_visuals.py
-```
-
 ---
 *Tools: Python (`pm4py`, `pandas`, `matplotlib`, `ijson`), SQL (SQLite), Celonis PQL, OCEL 2.0*
