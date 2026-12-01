@@ -1,0 +1,54 @@
+{
+  "model_name": "SAP_P2P_OCPM_Knowledge_Model",
+  "version": "1.0",
+  "object_graph": {
+    "sap_p2p_objects": [
+      "purchase_requisition",
+      "quotation",
+      "purchase_order",
+      "material",
+      "goods receipt",
+      "invoice receipt",
+      "payment"
+    ],
+    "bpic19_objects": ["PO", "POItem", "Vendor", "Resource"],
+    "governance_rules": [
+      "Always filter SAP P2P object_* tables with ocel_changed_field IS NULL before summing financial amounts.",
+      "Always aggregate child objects (GR, PO, POItem) before joining upward to avoid multi-object fan traps.",
+      "Exclude corrupt pre-2017 legacy timestamp outliers (e.g., 1948) from BPIC 2019 lead-time calculations."
+    ]
+  },
+  "annotated_kpis": [
+    {
+      "id": "maverick_buying_rate",
+      "name": "Maverick Buying Rate (Invoice Before PO)",
+      "pillar": "Financial & Compliance Risk",
+      "pql_logic": "COUNT(CASE WHEN FIRST_OCCURRENCE['Vendor creates invoice'] < FIRST_OCCURRENCE['Create Purchase Order Item'] THEN 1 END) / COUNT_TABLE('PO_ITEM')",
+      "threshold_warning_pct": 1.0,
+      "threshold_critical_pct": 5.0
+    },
+    {
+      "id": "duplicate_payment_rate",
+      "name": "Duplicate Payment Exposure Rate",
+      "pillar": "Financial & Compliance Risk",
+      "pql_logic": "PU_COUNT('PAYMENT', 'ACTIVITIES'.'EVENT_ID', 'ACTIVITIES'.'ACTIVITY_EN' = 'Execute Payment') > 1",
+      "threshold_warning_pct": 5.0,
+      "threshold_critical_pct": 15.0
+    },
+    {
+      "id": "payment_block_rate",
+      "name": "Payment Block Rate",
+      "pillar": "Financial & Compliance Risk",
+      "pql_logic": "COUNT(CASE WHEN PU_COUNT('PO_ITEM', 'ACTIVITIES'.'EVENT_ID', 'ACTIVITIES'.'ACTIVITY_EN' = 'Remove Payment Block') > 0 THEN 1 END) / COUNT_TABLE('PO_ITEM')",
+      "threshold_warning_pct": 10.0,
+      "threshold_critical_pct": 20.0
+    },
+    {
+      "id": "touchless_rate",
+      "name": "Touchless Order Rate",
+      "pillar": "Automation & Rework",
+      "pql_logic": "Share of orders/items with zero maverick flags, zero payment blocks, and zero price/qty/approval rework.",
+      "target_pct": 85.0
+    }
+  ]
+}

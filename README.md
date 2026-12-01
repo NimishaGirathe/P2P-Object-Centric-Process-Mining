@@ -85,15 +85,27 @@ Baseline touchless compliance stands at **50.8%** (SAP P2P) and **68.3%** (BPIC 
 
 ---
 
-## 6. Repository Structure & Quickstart
+## 6. Semantic Annotations, MCP Server & Process CoPilot Agent (Phase 7)
+
+To mirror how modern enterprise process intelligence exposes governed metrics to AI safely:
+- **Semantic Annotation Layer (`docs/knowledge_model_annotations.json`):** Codifies KPIs, PQL logic, SLA thresholds, and fan-trap governance rules.
+- **Governed MCP Server (`src/p2p_mcp_server.py`):** Exposes 7 fan-trap-safe analytical tools over `stdio` using the official `mcp` SDK (`MCPServer`).
+- **Process CoPilot Agent (`src/phase7_agent_copilot.py`):** Connects as an MCP client to answer executive questions on bottlenecks, maverick risk, and ROI using governed metrics rather than raw SQL.
+
+---
+## 7. Repository Structure & Quickstart
 
 ```text
 ├── dashboards/   # Exported executive charts (PNG)
 ├── data/         # Processed summary CSVs (raw 1.4 GB logs excluded via .gitignore)
 ├── docs/         # Schema/PQL guide, diagnostic notes & 5-min walkthrough script
 ├── sql/          # SQL queries & fan-trap demonstration
-└── src/          # Reproducible Python pipeline (Phases 1–6)
+└── src/          # Reproducible Python pipeline (Phases 1–7`)
 ```
 
+=======
+
+
+>>>>>>> 818fbde (Add Phase 7: semantic KPI annotations, P2P MCP server, and Process CoPilot agent)
 ---
 *Tools: Python (`pm4py`, `pandas`, `matplotlib`, `ijson`), SQL (SQLite), Celonis PQL, OCEL 2.0*
